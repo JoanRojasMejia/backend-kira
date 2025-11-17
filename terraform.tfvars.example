@@ -1,0 +1,30 @@
+# ====================
+# RAILWAY CONFIGURATION
+# ====================
+railway_token = "rly_xxxxxxxxxxxxxxxxxxxxx"  # Tu token de Railway API
+project_name  = "mi-proyecto-fintech"
+
+# ====================
+# GITHUB CONFIGURATION
+# ====================
+github_repo_url = "https://github.com/tu-usuario/tu-repo"
+github_branch   = "main"
+dockerfile_path = "Dockerfile"  # O "./docker/Dockerfile" si está en otra carpeta
+
+# ====================
+# DATABASE CONFIGURATION
+# ====================
+postgres_db_name     = "fintech_db"
+postgres_user        = "fintech_user"
+postgres_volume_size = 10  # GB
+
+# ====================
+# REDIS CONFIGURATION
+# ====================
+redis_volume_size = 2  # GB
+
+# ====================
+# API CONFIGURATION
+# ====================
+api_replicas = 2  # Número de instancias del API
+cors_origins = "https://app.tudominio.com,https://admin.tudominio.com,http://localhost:3000"

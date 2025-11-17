@@ -1,0 +1,5 @@
+export enum FeeApplicationType {
+  TRANSACTION_NUMBER = 'TRANSACTION_NUMBER',
+  AMOUNT_RANGE = 'AMOUNT_RANGE',
+  ALWAYS = 'ALWAYS',
+}
